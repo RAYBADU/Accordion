@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Frontend Mentor | FAQ accordion</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="shortcut icon" href="favicon-32x32.png" type="image/x-icon" />
+  </head>
+  <body>
+    <main>
+      <img
+        src="background-pattern-desktop.svg"
+        alt="background-pattern-desktop"
+        class="pattern-img"
+      />
+      <div class="card">
+        <div class="heading1">
+          <img src="icon-star.svg" alt="" class="star-icon" />
+          <h1>FAQs</h1>
+        </div>
+
+        <div class="heading2">
+          <p class="topic">What is Frontend Mentor, and how will it help me?</p>
+          <img src="icon-minus.svg" alt="" class="minus-icon" id="minus-icon" />
+        </div>
+        <p class="text" id="default-answer">
+          Frontend Mentor offers realistic coding challenges to help developers
+          improve their frontend coding skills with projects in HTML, CSS, and
+          JavaScript. It's suitable for all levels and ideal for portfolio
+          building.
+        </p>
+        <hr />
+        <br />
+        <!-- Accordion 1 -->
+        <div class="accordion">
+          <p class="topic">Is Frontend Mentor free?</p>
+          <img src="icon-plus.svg" alt="" class="plus-icon" id="plus-icon1" />
+        </div>
+        <p id="accordion-text1" class="answer"></p>
+        <hr />
+
+        <!-- Accordion 2 -->
+
+        <div class="accordion">
+          <p class="topic">
+            Can I use Frontend Mentor Projects in my portfolio ?
+          </p>
+          <img src="icon-plus.svg" alt="" class="plus-icon" id="plus-icon2" />
+        </div>
+        <p id="accordion-text2" class="answer"></p>
+        <hr />
+
+        <!-- Accordion 3 -->
+
+        <div class="accordion">
+          <p class="topic">
+            How can I get help if I'm stuck on a Frontend Mentor challenge?
+          </p>
+          <img src="icon-plus.svg" alt="" class="plus-icon" id="plus-icon3" />
+        </div>
+        <p id="accordion-text3" class="answer"></p>
+      </div>
+      <!--end of card-->
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
